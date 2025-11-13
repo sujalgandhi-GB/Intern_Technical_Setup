@@ -1,0 +1,26 @@
+{
+  "name": "intern-project-setup",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    
+    "build:node": "esbuild src/node.entry.ts --bundle --platform=node --outfile=dist/node.bundle.js --tsconfig=tsconfig.node.json",
+    "build:gas": "esbuild src/gas.entry.ts --bundle --platform=neutral --format=iife --outfile=build/code.js --tsconfig=tsconfig.gas.json",
+    "test": "echo \"Error: no test specified\" && exit 1"
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.8"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "esbuild": "^0.27.0"
+  }
+}
