@@ -1,12 +1,10 @@
 {
   "compilerOptions": {
     "target": "ES5",
-    "module": "none",
+    "module": "None",
     "outDir": "build",
     "rootDir": "src",
     "strict": true,
-    "esModuleInterop": false,
     "removeComments": true
-  },
-  "include": ["src/gas.entry.ts", "src/**/*.ts"]
+  }
 }

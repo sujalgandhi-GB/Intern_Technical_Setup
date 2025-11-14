@@ -1,11 +1,10 @@
 {
   "compilerOptions": {
     "target": "ES2020",
-    "module": "commonjs",
+    "module": "CommonJS",
     "outDir": "dist",
     "rootDir": "src",
     "strict": true,
     "esModuleInterop": true
-  },
-  "include": ["src/node.entry.ts", "src/**/*.ts"]
+  }
 }

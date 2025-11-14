@@ -7,13 +7,13 @@
     
     "build:node": "esbuild src/node.entry.ts --bundle --platform=node --outfile=dist/node.bundle.js --tsconfig=tsconfig.node.json",
     "build:gas": "esbuild src/gas.entry.ts --bundle --platform=neutral --format=iife --outfile=build/code.js --tsconfig=tsconfig.gas.json",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "vitest"
     
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "devDependencies": {
     "@types/node": "^24.10.1",
     "typescript": "^5.9.3",
